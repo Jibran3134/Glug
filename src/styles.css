@@ -12,3 +12,30 @@ html,body,#root{height:100%;overflow:hidden}body{min-height:0}.stage{height:100d
 @media(max-width:760px){.deskbar{height:48px;min-height:48px;justify-content:center}.showcase{height:calc(100dvh - 48px)}.phone-wrap{height:100%;width:100%}.phone{height:100%;width:100%;min-width:0;max-height:none}.phone-screen{height:100%}}
 
 .status-icons{display:flex;align-items:center;gap:3px;color:#1c2945}.status-icons svg{stroke-width:2.3}
+
+
+.glug-order-icon{height:42px;width:42px;border-radius:14px;background:#edf1ff;color:#3158c9;display:grid;place-items:center;flex:none}
+.order-product{overflow:hidden;margin-top:8px}
+.order-product-art{height:112px;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 50% 70%,#fff 0 22%,transparent 23%),linear-gradient(130deg,#eef3ff,#fff0e8)}
+.order-product-art span{font:900 31px Nunito,sans-serif;letter-spacing:2px;color:#173d87;text-shadow:0 3px 0 #d4e1ff}
+.order-product-art i{position:absolute;right:26%;top:23px;color:#efaf91;font:28px Nunito}
+.order-product-body{padding:13px}
+.order-product-body h3{font:900 16px Nunito,sans-serif;color:#203766;margin:9px 0 4px}
+.order-product-body>p{font-size:9px;line-height:1.55;color:#8994a7;margin:0 0 9px}
+.fixed-price{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid #eff1f6}
+.fixed-price>span,.order-quantity>span{font-size:9px;color:#8995a8}
+.fixed-price>b{font:900 14px Nunito,sans-serif;color:#173d87}
+.fixed-price small{font:600 8px 'DM Sans',sans-serif;color:#8e9aad}
+.order-quantity{display:flex;align-items:center;justify-content:space-between;margin:4px 0}
+.order-quantity .stepper{width:120px;height:36px}
+.order-quantity .stepper button{width:28px;height:26px;font-size:15px}
+.order-product-body .estimate-row{margin:0;padding:8px 0;font-size:9px}
+.order-product-body .estimate-row b{font-size:10px}
+.order-product-body .primary-full{margin-top:9px}
+.skip-delivery{width:100%;display:flex;align-items:center;gap:9px;margin:9px 0 5px;padding:10px;border:1px solid #f0e7e2;border-radius:13px;background:#fffaf7;text-align:left}
+.skip-delivery>span:first-child{width:31px;height:31px;border-radius:10px;background:#fff0e8;color:#c47b5c;display:grid;place-items:center}
+.skip-delivery>span:nth-child(2){flex:1}
+.skip-delivery b,.skip-delivery small{display:block}
+.skip-delivery b{font-size:9px;color:#435271}
+.skip-delivery small{font-size:8px;color:#9aa4b4;margin-top:3px}
+.skip-delivery>svg{color:#aab2bf}
