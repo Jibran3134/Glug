@@ -1,0 +1,1 @@
+export default { content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'], theme: { extend: { colors: { glug: { blue: '#032A76', cream: '#FBF5F0', peach: '#FBC5B5', ice: '#E8F1F7' } } } }, plugins: [] };
