@@ -50,4 +50,6 @@ html,body,#root{height:100%;overflow:hidden}body{min-height:0}.stage{height:100d
 .order-home-label small{font-size:8px;color:#d7e2ff;margin-top:3px}
 .order-home-action{display:flex;align-items:center;gap:3px;border-radius:9px;background:#fff;color:#173d87;padding:8px 9px;font-size:9px;font-weight:900}
 
-.order-art-svg{width:min(284px,94%);height:112px;overflow:visible;filter:drop-shadow(0 5px 4px #183b7b10)}
+
+
+.order-product-art img{width:220px;height:108px;object-fit:contain;mix-blend-mode:multiply}
