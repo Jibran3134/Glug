@@ -39,3 +39,13 @@ html,body,#root{height:100%;overflow:hidden}body{min-height:0}.stage{height:100d
 .skip-delivery b{font-size:9px;color:#435271}
 .skip-delivery small{font-size:8px;color:#9aa4b4;margin-top:3px}
 .skip-delivery>svg{color:#aab2bf}
+
+
+.order-home-cta{width:100%;min-height:58px;margin-top:9px;padding:8px 11px;border:0;border-radius:15px;background:linear-gradient(110deg,#082f7f,#3158c9);color:#fff;display:flex;align-items:center;gap:10px;text-align:left;box-shadow:0 8px 18px #173b8626;transition:transform .16s,box-shadow .16s}
+.order-home-cta:active{transform:scale(.985);box-shadow:0 4px 10px #173b8620}
+.order-home-icon{height:38px;width:38px;border-radius:12px;background:#ffffff24;display:grid;place-items:center;flex:none}
+.order-home-label{flex:1}
+.order-home-label b,.order-home-label small{display:block}
+.order-home-label b{font:900 12px Nunito,sans-serif}
+.order-home-label small{font-size:8px;color:#d7e2ff;margin-top:3px}
+.order-home-action{display:flex;align-items:center;gap:3px;border-radius:9px;background:#fff;color:#173d87;padding:8px 9px;font-size:9px;font-weight:900}
